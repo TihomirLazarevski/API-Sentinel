@@ -1,0 +1,4 @@
+requests>=2.32.4,<3
+jsonschema>=4.23,<5
+PyYAML>=6.0.2,<7
+reportlab>=4.2,<5
